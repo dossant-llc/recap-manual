@@ -1055,7 +1055,7 @@ A: Use recording software that selects the connected external input and captures
 <p><strong>Q: What devices work as the CALL source?</strong>
 A: A device with an AHJ/CTIA 3.5mm TRRS headset path is a candidate. A working headset establishes a direct-call baseline, not compatibility of the complete RECAP recording chain. Check the <a href="../getting-started/requirements/#compatibility-checklist">compatibility checklist</a>, including microphone-capable adapters/app routing, then run the <a href="../using-recap/making-calls/#setup-and-two-sided-test">two-sided test</a>.</p>
 <p><strong>Q: Can I use RECAP with my computer's headset port?</strong>
-A: Yes, as the <strong>call device</strong>. If your computer has a combo headset jack (common on laptops), RECAP plugs into it and you take Zoom, Teams or other calls through your headset. The recording itself goes to a <strong>separate recording device</strong> whose input is a stereo microphone input with plug-in power. See the Zoom question below.</p>
+A: Yes, as the <strong>call device</strong>. If your computer has a combo headset jack (common on laptops), RECAP plugs into it and you take Zoom, Teams or other calls through your headset. The recording itself goes to a <strong>separate recording device</strong> whose input is a stereo microphone input with plug-in power enabled, where available. See the Zoom question below.</p>
 <p><strong>Q: Do I need batteries?</strong>
 A: RECAP S2 requires no batteries, charging, or separate power supply. For the recommended recording setup, use a stereo microphone input with plug-in power enabled, where available. Never connect RECAP to phantom power. See <a href="../getting-started/requirements/#power">Power</a>.</p>
 <hr />
@@ -1081,7 +1081,7 @@ A: Check the selected external input, recording gain and processing. Raise gain 
 <hr />
 <h3 id="recording-questions">Recording Questions</h3>
 <p><strong>Q: Can I record to a voice recorder instead of computer?</strong>
-A: A recorder is a candidate if its external input meets the <a href="../getting-started/requirements/#recording-device-compatibility">recorder checklist</a>. Use stereo MIC mode, plug-in power where supported, and processing off for the initial <a href="../using-recap/making-calls/#setup-and-two-sided-test">two-sided test</a>. Matching specifications are not a physically tested configuration; electrical validation remains pending. Never connect phantom power.</p>
+A: A recorder is a candidate if its external input meets the <a href="../getting-started/requirements/#recording-device-compatibility">recorder checklist</a>. Use stereo MIC mode, plug-in power where supported, and processing off for the initial <a href="../using-recap/making-calls/#setup-and-two-sided-test">two-sided test</a>. Matching specifications are not a physically tested configuration. Never connect phantom power.</p>
 <p><strong>Q: Can I use RECAP with Zoom, Teams, or Skype calls on my computer?</strong>
 A: A computer can be CALL when its AHJ/CTIA wired headset path carries both app audio and the headset mic. Use a separate REC device meeting the <a href="../getting-started/requirements/#compatibility-checklist">checklist</a>, and confirm routing/capture with the <a href="../using-recap/making-calls/#setup-and-two-sided-test">two-sided test</a>. The app name or headset jack alone does not certify the complete chain.</p>
 <p><strong>Q: What recording quality should I use?</strong>
@@ -1091,9 +1091,9 @@ A: Yes, in Audacity. Record in stereo, then use "Split Stereo Track". Each voice
 <hr />
 <h3 id="troubleshooting-questions">Troubleshooting Questions</h3>
 <p><strong>Q: My headset works with my phone but not with RECAP. Why?</strong>
-A: This is rare but can happen with unusual headset wiring. Try a different headset (Apple EarPods are a good test). If multiple headsets fail, contact support.</p>
+A: Repeat the test with a second wired headset (Apple 3.5mm EarPods are a good test). If the result changes, or several headsets behave the same way, contact support with both results.</p>
 <p><strong>Q: I hear static or noise. What's wrong?</strong>
-A: Check all connections are firm. Move RECAP away from power adapters. Lower microphone gain to 70-80%. Try a different headset.</p>
+A: Check all connections are firm. Move RECAP away from power adapters. Lower the recording gain step by step until peaks stop flattening. If you record to a laptop, unplug its charger and retest. Try a second wired headset.</p>
 <p><strong>Q: Can I use a splitter cable to record to multiple devices?</strong>
 A: No supported configuration for splitters exists.</p>
 <hr />
@@ -1107,7 +1107,7 @@ A: RECAP has no batteries or moving parts. The jacks and cables are the parts th
 <hr />
 <h3 id="technical-questions">Technical Questions</h3>
 <p><strong>Q: What is MONO vs STEREO input?</strong>
-A: STEREO input has 2 channels (can record left and right separately). MONO input has 1 channel (records only one side). RECAP requires STEREO to record both sides of conversation.</p>
+A: STEREO input has 2 channels (can record left and right separately). MONO input has 1 channel: it can drop a voice or mix both together, and can affect your live call. RECAP needs a STEREO microphone input to keep the two voices separate.</p>
 <p><strong>Q: What is AHJ standard?</strong>
 A: American Headset Jack - the standard headphone connector pinout used by iPhone, Android, and most cell phones. Opposite of OMTP (rare, older phones).</p>
 <p><strong>Q: Why does the scanner show my input as MONO?</strong>

@@ -996,7 +996,8 @@
 <p>⚠️ <strong>This is about your recording.</strong> If your <em>callers</em> say you sound faint, quiet, or distant during the call, that's a different signal path and none of the gain settings below will fix it — see <a href="../far-end-audio/">Callers Say I Sound Muffled or Distant</a>.</p>
 </blockquote>
 <p><strong>Solutions (try in order):</strong></p>
-<p><strong>1. ⭐ Most common: audio input gain too low</strong></p>
+<p><strong>1. Audio input gain too low</strong></p>
+<p>If it's the caller who is quiet, start with item 4 (phone call volume).</p>
 <p>Raise the input level step by step while watching both voices. Stop before the loudest peaks flatten.</p>
 <ul>
 <li><strong>Windows:</strong></li>
@@ -1034,7 +1035,7 @@
 <p><strong>5. Weak headset microphone</strong></p>
 <ul>
 <li>Some cheap headsets have poor quality</li>
-<li>Try different headset (Apple EarPods are good reference)</li>
+<li>Try a second wired headset (Apple 3.5mm EarPods are a good reference)</li>
 </ul>
 <hr />
 <h3 id="problem-audio-routes-to-speaker-or-one-ear-with-lightningusb-c-adapter">Problem: Audio Routes to Speaker or One Ear with Lightning/USB-C Adapter</h3>
@@ -1089,7 +1090,7 @@ Unplug the adapter, restart the phone, then reconnect in the order above.</p>
 <p><strong>Try different headset</strong></p>
 </li>
 <li>
-<p>Confirms if it's headset compatibility issue</p>
+<p>If the result changes, tell support both results</p>
 </li>
 <li>
 <p><strong>If none of the above work</strong></p>
@@ -1123,20 +1124,19 @@ Unplug the adapter, restart the phone, then reconnect in the order above.</p>
 <li>
 <p><strong>Microphone gain too high (causing distortion)</strong></p>
 </li>
-<li>Lower gain to 70-80%</li>
+<li>Lower the gain step by step until the peaks stop flattening</li>
 <li>
 <p>Look for clipping in waveform (flattened peaks)</p>
 </li>
 <li>
-<p><strong>Poor quality headset</strong></p>
+<p><strong>Headset</strong></p>
 </li>
-<li>Some cheap headsets have noisy electronics</li>
-<li>Try different headset</li>
+<li>Repeat the test with a second wired headset. If the result changes, tell support both results</li>
 </ol>
 <hr />
 <h3 id="problem-left-and-right-channels-are-swapped">Problem: Left and Right Channels Are Swapped</h3>
 <p><strong>Symptom:</strong> Your voice is on the right channel and the caller is on the left (or vice versa from what you expected)</p>
-<p><strong>This is normal — not a defect.</strong> RECAP's hardware outputs your voice on one channel and the caller's voice on the other, but which is "left" and which is "right" depends on your recording device. USB audio adapters, voice recorders, and some computer sound cards interpret the Tip and Ring pins differently, which can swap the channels.</p>
+<p><strong>This is normal — not a defect.</strong> RECAP's hardware outputs your voice on one channel and the caller's voice on the other, but which is "left" and which is "right" depends on your recording device. Some USB audio adapters, voice recorders and computer sound cards swap left and right.</p>
 <p><strong>How to verify:</strong></p>
 <ol>
 <li>Record a short test call</li>
@@ -1154,11 +1154,11 @@ Unplug the adapter, restart the phone, then reconnect in the order above.</p>
 </ol>
 <hr />
 <h3 id="problem-not-working-on-mac">Problem: Not Working on Mac</h3>
-<p><strong>Most Macs have MONO-only or LINE IN ports</strong></p>
+<p><strong>Many Mac inputs are mono or line-level, so check the one you use</strong></p>
 <p><strong>Diagnostic:</strong></p>
 <ol>
 <li>Run device scanner: <a href="https://recapmycalls.com/audio/scanner/">https://recapmycalls.com/audio/scanner/</a></li>
-<li>Most Macs show MONO only → USB adapter needed</li>
+<li>Run the Scanner on the input you plan to use. If it reports MONO, check the selected input and mode before buying an interface.</li>
 </ol>
 <p><strong>Mac audio port types:</strong></p>
 <ul>
