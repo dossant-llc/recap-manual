@@ -21,11 +21,10 @@ For recorder details and the open electrical-validation issue, see
 
 ### What a compatibility claim means
 
-A **physically tested configuration** needs a recorded test for those exact models
-and settings. A tested phone adapter does not validate every phone, app or recorder
-used with it. A **specification-based expectation** means the manufacturer's manual
-matches the requirements; it is useful evidence, but not certification or a guarantee
-for the whole chain. If the evidence is missing, compatibility is unresolved.
+**"Tested"** means we recorded a call with those exact models. **"Matches on paper"**
+means the maker's manual meets our requirements but we haven't tried it. Either way,
+run the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test) on
+your own setup.
 
 If our setup instructions are unclear or the documented setup fails, [contact support](../support.md)
 with the specific question or symptom. We can help isolate the RECAP setup; you do not
@@ -108,7 +107,7 @@ that its **input** captures two channels. A combo headset jack carries stereo
 headphone output plus a mono microphone input; it cannot directly capture S2's two
 recording channels. A headphone output cannot record at all.
 
-Use the [Audio Device Scanner](https://recapmycalls.com/audio/) to check the selected
+Use the [Audio Device Scanner](https://recapmycalls.com/audio/scanner/) to check the selected
 input's reported channel capability. It does not measure plug-in power, prove a
 signal is present, or certify the complete chain. Confirm capture with the
 [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test).

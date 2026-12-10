@@ -2,7 +2,7 @@
 
 ### What RECAP Does
 
-RECAP is a hardware audio converter. It sits between your phone and your headset, and it does two things at once:
+RECAP is a passive splitter. It sits between your phone and your headset, and it does two things at once:
 
 1. **Passes call audio through to your headset** — so you can talk normally, as if RECAP wasn't there.
 2. **Sends a separate recording output to your computer** — this is where both sides of the conversation are captured for recording.

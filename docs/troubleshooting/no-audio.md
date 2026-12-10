@@ -7,7 +7,7 @@
 **Work through the [diagnostic flowchart](device-scanner.md). These are checks, not a diagnosis from silence alone:**
 
 1. **Check the selected input and channel mode**
-   - Run scanner: <https://recapmycalls.com/audio/>
+   - Run scanner: <https://recapmycalls.com/audio/scanner/>
    - Confirm the actual external input and capture mode with the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test). Consider an interface only if that input is confirmed insufficient; see [input checks](device-scanner.md#when-you-need-it).
 
 2. **Audio input gain too low/muted**
@@ -25,7 +25,7 @@
 
 5. **Wrong input device selected in software**
    - Check recording software settings
-   - Select "RECAP" or "External Microphone"
+   - Select the input RECAP's cable is plugged into (for example "External Microphone" or "USB Audio Device"); RECAP itself never appears in the list
 
 ---
 
@@ -80,7 +80,7 @@ Also use the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided
 1. **Check the selected input and channel mode**
    - Many computers have mono microphone inputs; check the exact selected input rather than assuming from the brand
    - A mono input can only capture one of RECAP's two channels
-   - Run the [Audio Device Scanner](https://recapmycalls.com/audio/) to check
+   - Run the [Audio Device Scanner](https://recapmycalls.com/audio/scanner/) to check
    - The scan alone does not identify the cause. Use the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test), and consider another input/interface only if the external input is confirmed unable to capture stereo.
 
 2. **Echo cancellation or noise suppression enabled**

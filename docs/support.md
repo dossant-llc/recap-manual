@@ -25,7 +25,7 @@ The full chain, in order. The easiest way to tell us is against [this connection
 **5. Does it work without RECAP?**
 Plug the headset straight into your call device and make a test call. Can you hear them, and can they hear you?
 
-**If it's a recording problem, add:** a screenshot of the [device scanner](https://recapmycalls.com/audio/) results, what you hear on playback (silence, one side only, too quiet), your operating system and recording software, and — if you swapped the cable that came in the box — what cable you're using instead.
+**If it's a recording problem, add:** a screenshot of the [device scanner](https://recapmycalls.com/audio/scanner/) results, what you hear on playback (silence, one side only, too quiet), your operating system and recording software, and — if you swapped the cable that came in the box — what cable you're using instead.
 
 **If your callers say you sound muffled, add:** which rung of the [three-rung ladder](troubleshooting/far-end-audio.md#step-2-the-three-rung-ladder) it first got worse at.
 
