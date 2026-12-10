@@ -504,10 +504,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#plug-in-power-and-voltage-validation-pending" class="md-nav__link">
+  <a href="#power" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Plug-in power and voltage: validation pending
+        Power
       
     </span>
   </a>
@@ -1027,10 +1027,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#plug-in-power-and-voltage-validation-pending" class="md-nav__link">
+  <a href="#power" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Plug-in power and voltage: validation pending
+        Power
       
     </span>
   </a>
@@ -1276,24 +1276,8 @@ A phone's Lightning/USB-C headphone adapter normally exposes a combo headset inp
 not this stereo recording input. Using a second mobile device as REC requires a
 stereo microphone interface supported by that device and recording app; a connector
 adapter alone is insufficient.</p>
-<h4 id="plug-in-power-and-voltage-validation-pending">Plug-in power and voltage: validation pending</h4>
-<p>Earlier versions of this manual said recorder bias powers S2 and specified a <strong>2 V
-maximum</strong>. That explanation and limit were not adequately supported. Review of the
-archived <strong>S2 v40</strong> fabrication artwork shows a passive resistor/capacitor circuit
-with a series coupling capacitor on <strong>each</strong> recording channel. This conflicts
-with the earlier DC-power explanation. Revision applicability and bench validation
-remain open; we have not established a validated S2 interface voltage range.</p>
-<p>Keep the documented stereo MIC-mode / plug-in-power setup while validation is
-pending. A capacitor's <strong>10 V component rating does not establish a 10 V safe
-interface limit</strong>, and this correction does not validate line-only inputs or higher
-voltages. Do not connect phantom power.</p>
-<p>For example, the <a href="https://zoomcorp.com/manuals/h1essential-en/">Zoom H1essential manual</a>
-specifies a stereo mini input, 2 kΩ impedance and 2.5 V plug-in power. The
-<a href="https://zoomcorp.com/manuals/h4essential-en/">H4essential manual</a> specifies a stereo
-mini input, at least 2 kΩ and selectable plug-in power, without establishing its
-voltage. These are <strong>specification-based candidates</strong>, subject to the open S2
-interface validation. No exact-model RECAP physical test or complete iPhone/Teams
-chain test has been established for these examples. They are not certified setups.</p>
+<h4 id="power">Power</h4>
+<p>RECAP S2 requires no batteries, charging, or separate power supply. For the recommended recording setup, use a stereo microphone input with plug-in power enabled, where available. Never connect RECAP to phantom power.</p>
 <hr />
 <h3 id="whats-not-compatible">What's NOT Compatible</h3>
 <p><strong>❌ LINE IN ports</strong></p>
@@ -1306,7 +1290,7 @@ chain test has been established for these examples. They are not certified setup
 <ul>
 <li>Professional mixer equipment</li>
 <li><strong>Never connect RECAP to phantom power.</strong> It is different from microphone plug-in power.</li>
-<li>See the <a href="#plug-in-power-and-voltage-validation-pending">pending voltage validation</a>; no numerical S2 interface limit is established here.</li>
+<li>See <a href="#power">Power</a>.</li>
 </ul>
 <p><strong>⚠️ Mobile devices as recorder (requires USB adapter)</strong></p>
 <ul>
