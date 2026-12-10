@@ -2,12 +2,12 @@
 
 ### What RECAP Does
 
-RECAP is a passive splitter. It sits between your phone and your headset, and it does two things at once:
+RECAP is a call recording adapter. It sits between your phone and your headset, and it does two things at once:
 
 1. **Passes call audio through to your headset** — so you can talk normally, as if RECAP wasn't there.
 2. **Sends a separate recording output to your computer** — this is where both sides of the conversation are captured for recording.
 
-These are two independent outputs. They carry different signals. Understanding this distinction is key to troubleshooting any audio issue.
+These are two separate paths carrying different signals, and they can still affect each other: what's plugged into the MIC jack can change how your caller hears you. Keeping the two apart in your head is the key to troubleshooting.
 
 **Audio flow:**
 
@@ -46,7 +46,7 @@ The pass-through sends your phone's call audio straight to your headset. RECAP d
 
 > **This assumes your headset has a microphone on the cable.** If it doesn't, your call device uses its own built-in microphone instead — so your caller hears you from wherever the phone is sitting, which can make you sound distant. If people tell you that you sound muffled, start here: [Callers Say I Sound Muffled or Distant](../troubleshooting/far-end-audio.md).
 
-**Example:** You're on a call with a client. You hear their voice in both ears of your headset, they hear your voice through the headset mic. You talk normally. From a call quality perspective, RECAP itself changes nothing.
+**Example:** You're on a call with a client. You hear their voice in both ears of your headset, they hear your voice through the headset mic. You talk normally. With nothing in the MIC jack, RECAP itself shouldn't change how the call sounds. With a recorder connected, use the unplug check above if callers notice a difference.
 
 **If you only hear in one ear through the headset pass-through, that is not the recording split.** Compare the direct-headset baseline and complete chain to isolate the path; see [headset troubleshooting](../troubleshooting/no-audio.md#problem-only-hear-in-one-ear-headset).
 

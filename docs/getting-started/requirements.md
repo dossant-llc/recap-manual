@@ -58,7 +58,7 @@ RECAP uses the call device's **AHJ/CTIA combo headset connection** (3.5mm TRRS).
 
 > ⚠️ **The one rule that matters most: the microphone has to be on the headset cable.**
 >
-> RECAP is a passive splitter — it can only work with audio that physically travels through its cable. If your headset has no microphone on the cable, your voice never enters the chain: your call device uses its own built-in microphone instead. Your recording will be missing your side, and your callers may hear you as distant, since that microphone can be sitting on your desk while you wear the headset.
+> RECAP can only work with audio that physically travels through its cable. If your headset has no microphone on the cable, your voice never enters the chain: your call device uses its own built-in microphone instead. Your recording will be missing your side, and your callers may hear you as distant, since that microphone can be sitting on your desk while you wear the headset.
 >
 > **How to check:** look along the cable for a boom arm, or a small inline blob partway down the wire (often with the volume buttons). That blob is the microphone. No boom and no blob means no microphone on the cable.
 

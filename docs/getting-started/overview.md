@@ -1,12 +1,12 @@
 ## What is RECAP?
 
-RECAP is a small passive splitter that lets you record both sides of a conversation through a compatible wired headset — phone calls, computer meetings, or other calls through a headset.
+RECAP is a small call recording adapter that lets you record both sides of a conversation through a compatible wired headset — phone calls, computer meetings, or other calls through a headset.
 
 **What it does:**
 
 - Captures both sides of the conversation (your voice + their voice)
 - Works with devices that have a wired headset port, or a tested adapter (phones, laptops, tablets)
-- Outputs to any device with stereo microphone input
+- Records to a separate device with a stereo microphone input (confirm with the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test))
 - Pass-through audio so you can hear in real-time
 
 **What you get:**

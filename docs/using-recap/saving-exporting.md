@@ -24,10 +24,11 @@
 
 1. Open Audacity
 2. Check input device at top: Should be the input RECAP's cable is plugged into (for example "External Microphone", "Microphone" or "USB Audio Device"). RECAP itself never appears in the list
-3. Click red record button
-4. Make your call
-5. Click yellow stop button
-6. File → Export → Export as MP3 (or WAV for best quality)
+3. Set the recording channels to **2 (Stereo)** next to the input device, so the two voices stay separate
+4. Click red record button
+5. Make your call
+6. Click yellow stop button
+7. File → Export → Export as MP3 (or WAV for best quality)
 
 ---
 
