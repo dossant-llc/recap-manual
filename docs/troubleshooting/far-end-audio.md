@@ -1,6 +1,6 @@
 ### Problem: Callers Say I Sound Muffled or Distant
 
-**Symptom:** People on the other end say your voice sounds muffled, distant, far away, or like you're on speakerphone — or they keep asking you to repeat yourself.
+**Symptom:** People on the other end say your voice sounds muffled, distant, quiet, buzzy or humming, far away, or like you're on speakerphone — or they keep asking you to repeat yourself.
 
 > ⚠️ **This page is about the live call, not the recording.** If your *recording* is silent, one-sided, or too quiet, you are on the wrong page — see [No Audio Recorded](no-audio.md) or [Low Volume & Noise](low-volume-noise.md). Those tests examine the recording output, and they cannot grade what your caller hears. (One exception: if your own voice is completely missing from a recording, check both the [headset mic](#cause-1-most-common-no-microphone-on-the-headset-cable) and the recording input; that symptom alone does not establish the cause. See [only one side recorded](no-audio.md#problem-recording-only-has-audio-on-one-side).)
 
