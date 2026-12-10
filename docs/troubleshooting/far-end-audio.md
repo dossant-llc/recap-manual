@@ -36,13 +36,13 @@ Add exactly **one** link to the chain per rung, and leave a voicemail after each
 | **2** | Headset → RECAP → phone. Nothing in RECAP's MIC jack. | See [Cause 3: connection order](#cause-3-connection-order), and check the headset is in the pass-through jack rather than the MIC jack. |
 | **3** | Headset → RECAP → phone, **plus** the boxed recording cable from RECAP's MIC jack to your recorder's stereo microphone input, with the recorder on. **Rebuild the whole chain and plug the phone in LAST** — don't just add the cable to what's already connected, or you'll break the connection order and get a misleading result. | The recording connection introduces the observed change; see [Cause 4 checks](#cause-4-wrong-jack-or-the-wrong-recording-cable) without treating them as a verdict. |
 
-**Sounds the same at every rung?** Then RECAP and the recording cable aren't changing how you sound. Look at signal strength, the room or the other person's line, and try the same test on a different phone or in a different location. If callers still say you sound muffled, [contact support](../support.md) and say exactly that.
+**Sounds the same at every rung?** Then this test found no change from RECAP or the recording cable, though it can miss a problem that comes and goes. Look at signal strength, the room or the other person's line, and try the same test on a different phone or in a different location. If callers still say you sound muffled, [contact support](../support.md) and say exactly that.
 
 ---
 
 ### Cause 1 (most common): no microphone on the headset cable
 
-RECAP is a passive splitter. It can only pass along audio that physically travels through its cable. If your headset has no microphone **on the cable**, your voice never enters the chain — your call device uses its own built-in microphone instead. That microphone may be lying on your desk while you are wearing the headset, so you can come across as distant.
+RECAP can only pass along audio that physically travels through its cable. If your headset has no microphone **on the cable**, your voice never enters the chain — your call device uses its own built-in microphone instead. That microphone may be lying on your desk while you are wearing the headset, so you can come across as distant.
 
 The confusing part: your phone does this with *any* mic-less headset, so swapping one mic-less headset for another changes nothing, and it starts to look like a device fault when it isn't.
 

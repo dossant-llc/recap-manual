@@ -54,3 +54,6 @@ page is wrong. Facts that matter for customer copy:
    schematic names: don't use them in the manual.
 
 9. **Internal notes stay unpublished.** MkDocs publishes every `.md` under `docs/`. Put internal notes outside `docs/`, or add them to `exclude_docs` in `mkdocs.yml`.
+
+10. **Describe what RECAP does, not how it's built.** Call it a call recording adapter.
+    Don't say "passive splitter" or describe parts in customer copy.
