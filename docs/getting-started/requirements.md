@@ -16,7 +16,7 @@ connection and input specifications, rather than a product name or headphone jac
 | Calling app | Call audio and the headset microphone must both route through the wired headset path, including in apps such as Teams |
 
 **Before an important call:** follow [setup and the two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test).
-For recorder details and the open electrical-validation issue, see
+For recorder details, see
 [Recording Device Compatibility](#recording-device-compatibility).
 
 ### What a compatibility claim means

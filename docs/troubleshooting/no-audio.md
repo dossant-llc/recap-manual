@@ -55,7 +55,7 @@
 
 4. **Phone adapter issue**
    - If using a Lightning or USB-C to 3.5mm adapter, try a different one
-   - Some cheap adapters don't pass all channels correctly
+   - If a different adapter changes the result, tell support which adapters you tried
    - Tested adapters: <https://recapmycalls.com/compatible-adapters-for-recap/>
 
 ---
@@ -68,7 +68,7 @@
 recording input and the headset microphone path.** This symptom alone does not
 identify a fault. Check these setup points:
 
-- The recorder input is a **stereo MIC input (not LINE IN) that supplies plug-in power**. Your recorder's manual will say; see [Recording Device Compatibility](../getting-started/requirements.md#recording-device-compatibility).
+- The recorder input is a **stereo MIC input (not LINE IN)**, with plug-in power enabled, where available. Your recorder's manual will say; see [Recording Device Compatibility](../getting-started/requirements.md#recording-device-compatibility).
 - Your headset has a **microphone on its cable**. Without one, your phone uses its own mic and your voice never reaches RECAP. See [Cause 1](far-end-audio.md#cause-1-most-common-no-microphone-on-the-headset-cable).
 - If your phone uses a Lightning or USB-C adapter, you **connect the phone last**. See [connection order](far-end-audio.md#cause-3-connection-order).
 
@@ -78,7 +78,7 @@ Also use the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided
 
 1. **Check the selected input and channel mode**
    - Many computers have mono microphone inputs; check the exact selected input rather than assuming from the brand
-   - A mono input can only capture one of RECAP's two channels
+   - A mono input can drop a voice or mix both together
    - Run the [Audio Device Scanner](https://recapmycalls.com/audio/scanner/) to check
    - The scan alone does not identify the cause. Use the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test), and consider another input/interface only if the external input is confirmed unable to capture stereo.
 

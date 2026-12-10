@@ -58,3 +58,7 @@ nav:
       - Device Scanner: troubleshooting/device-scanner.md
   - FAQ: faq.md
   - Contact Support: support.md
+
+exclude_docs: |
+  assets/images/IMAGE-INVENTORY.md
+  assets/images/original/
