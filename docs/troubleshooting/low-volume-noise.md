@@ -6,7 +6,9 @@
 
 **Solutions (try in order):**
 
-**1. ⭐ Most common: audio input gain too low**
+**1. Audio input gain too low**
+
+If it's the caller who is quiet, start with item 4 (phone call volume).
 
 Raise the input level step by step while watching both voices. Stop before the loudest peaks flatten.
 
@@ -42,7 +44,7 @@ Raise the input level step by step while watching both voices. Stop before the l
 **5. Weak headset microphone**
 
 - Some cheap headsets have poor quality
-- Try different headset (Apple EarPods are good reference)
+- Try a second wired headset (Apple 3.5mm EarPods are a good reference)
 
 ---
 
@@ -101,7 +103,7 @@ Unplug the adapter, restart the phone, then reconnect in the order above.
    - Try unplugging and reconnecting firmly
 
 3. **Try different headset**
-   - Confirms if it's headset compatibility issue
+   - If the result changes, tell support both results
 
 4. **If none of the above work**
    - [Contact support](../support.md) with these test results
@@ -126,12 +128,11 @@ Unplug the adapter, restart the phone, then reconnect in the order above.
    - If you record to a laptop, unplug its charger and retest
 
 4. **Microphone gain too high (causing distortion)**
-   - Lower gain to 70-80%
+   - Lower the gain step by step until the peaks stop flattening
    - Look for clipping in waveform (flattened peaks)
 
-5. **Poor quality headset**
-   - Some cheap headsets have noisy electronics
-   - Try different headset
+5. **Headset**
+   - Repeat the test with a second wired headset. If the result changes, tell support both results
 
 ---
 
@@ -139,7 +140,7 @@ Unplug the adapter, restart the phone, then reconnect in the order above.
 
 **Symptom:** Your voice is on the right channel and the caller is on the left (or vice versa from what you expected)
 
-**This is normal — not a defect.** RECAP's hardware outputs your voice on one channel and the caller's voice on the other, but which is "left" and which is "right" depends on your recording device. USB audio adapters, voice recorders, and some computer sound cards interpret the Tip and Ring pins differently, which can swap the channels.
+**This is normal — not a defect.** RECAP's hardware outputs your voice on one channel and the caller's voice on the other, but which is "left" and which is "right" depends on your recording device. Some USB audio adapters, voice recorders and computer sound cards swap left and right.
 
 **How to verify:**
 
@@ -161,12 +162,12 @@ Unplug the adapter, restart the phone, then reconnect in the order above.
 
 ### Problem: Not Working on Mac
 
-**Most Macs have MONO-only or LINE IN ports**
+**Many Mac inputs are mono or line-level, so check the one you use**
 
 **Diagnostic:**
 
 1. Run device scanner: <https://recapmycalls.com/audio/scanner/>
-2. Most Macs show MONO only → USB adapter needed
+2. Run the Scanner on the input you plan to use. If it reports MONO, check the selected input and mode before buying an interface.
 
 **Mac audio port types:**
 

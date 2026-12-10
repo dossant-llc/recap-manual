@@ -34,15 +34,15 @@ RECAP is a small passive splitter that lets you record both sides of a conversat
 
 - ⚠️ **CRITICAL:** Many old headsets don't work with modern devices
 - Test your headset FIRST (see [Quick Start, Step 1](quick-start.md))
-- Apple EarPods work well as a reference headset
+- Apple 3.5mm EarPods work well as a reference headset
 
 **3. Recording device with STEREO microphone input**
 
 - This is where most issues happen
-- Most modern laptops/Macs only have MONO input
+- Many built-in computer inputs are mono, so check yours
 - Use our free scanner to check: **<https://recapmycalls.com/audio/scanner/>**
 
-- If MONO only → You need a USB adapter that adds a stereo mic input ([which ones](https://recapmycalls.com/compatible-adapters-for-recap/))
+- If it's MONO after checking the input and mode → a USB adapter that adds a stereo mic input ([which ones](https://recapmycalls.com/compatible-adapters-for-recap/))
 
 **4. Recording software (free)**
 

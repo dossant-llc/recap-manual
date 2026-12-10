@@ -197,7 +197,7 @@ RECAP uses.
 If baseline test failed, fix these issues:
 
 **Check port type:**
-- Pink jack = MIC IN ✅ (correct)
+- Pink usually marks a mic input; confirm it records two channels
 - Blue jack often indicates LINE IN; confirm the actual input specification
 - Green jack = Speaker/Headphone OUT ❌ (wrong)
 
@@ -251,7 +251,7 @@ alone does not establish that capability.
 **What it has to do — these are the criteria, not a brand:**
 
 - ✅ **Stereo** microphone input (2 channels) — the one that matters most
-- ✅ Supplies bias voltage (plug-in power) to the mic input
+- ✅ Plug-in power for external microphones, where available
 - ✅ Plug-and-play on your OS, no drivers
 
 **Which specific models we currently recommend, and where to buy them, is on the
@@ -276,12 +276,12 @@ flowchart LR
 **Setup steps:**
 
 1. Plug USB adapter into computer's USB port
-2. Connect RECAP's output to USB adapter's MIC IN jack
+2. Connect RECAP's MIC jack to the USB adapter's mic input
 3. Computer will automatically recognize "USB Audio Device"
 4. In recording software, select "USB Audio Device" as input
 5. Test recording - should now capture both channels
 
-**That's it!** The USB adapter gives your computer a true stereo microphone input.
+Then run the [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test) to confirm both channels.
 
 ### Checking Any Adapter Yourself
 
@@ -290,7 +290,7 @@ If the ones on the guide aren't available where you are, look for:
 **Required features:**
 
 - **Stereo microphone input** (2 channels) - most important
-- Bias voltage for external microphones
+- Plug-in power for external microphones, where available
 - Specifications mention "stereo mic input" or "2-channel input"
 
 **NOT compatible:**

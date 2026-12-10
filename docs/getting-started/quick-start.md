@@ -74,8 +74,7 @@ This free browser tool scans your computer's audio inputs.
 
 If the intended input is confirmed to lack stereo MIC capture, use another supported
 input or a suitable [stereo microphone interface](https://recapmycalls.com/compatible-adapters-for-recap/).
-Computer brand/age and scanner channel count alone establish neither a unit defect
-nor its absence. Follow the [compatibility checklist](requirements.md#compatibility-checklist)
+Follow the [compatibility checklist](requirements.md#compatibility-checklist)
 and [two-sided test](../using-recap/making-calls.md#setup-and-two-sided-test).
 
 **Take a screenshot** of the scanner results - helpful if you need support later.
@@ -94,8 +93,8 @@ Phone ──→ RECAP ──→ Headset
 
 **Connection:**
 
-- Use included cable to connect RECAP's MIC output to:
-  - **If STEREO input:** Computer's MIC IN port (pink or mic icon)
+- Use the included cable to connect RECAP's MIC jack to:
+  - **If STEREO input:** Computer's MIC IN port (a mic input; pink often marks one, but confirm it records two channels)
   - **If MONO input:** USB adapter's MIC IN jack → USB adapter → Computer USB port
 
 **⚠️ Must be MIC IN (not LINE IN)**
@@ -131,7 +130,7 @@ useful levels on separate recorded channels before relying on the setup.
 
 **🎉 That's it! You're ready to record calls.**
 
-After first-time setup, it's plug-and-play. Just connect everything and hit record.
+After first-time setup, connect in the same order each time (phone last) and repeat the test after changing any device.
 
 ---
 

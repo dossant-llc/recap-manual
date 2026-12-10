@@ -49,3 +49,5 @@ page is wrong. Facts that matter for customer copy:
 8. **Jack names:** keep the names the manual uses (headset jack, MIC jack) and use them
    the same way on every page. They should match what's printed on the unit; check
    the case before renaming anything.
+
+9. **Internal notes stay unpublished.** MkDocs publishes every `.md` under `docs/`. Put internal notes outside `docs/`, or add them to `exclude_docs` in `mkdocs.yml`.
