@@ -91,6 +91,8 @@ This one only shows up at rung 3 — fine without the recording cable, worse wit
 1. **The recording cable is in RECAP's MIC jack**, not the headset pass-through jack.
 2. **The recording cable is the 3-pole (TRS) cable that ships in the box.** Count the black bands on the plug: **2 bands = TRS (correct), 3 bands = TRRS (wrong)**. A 4-pole cable looks close enough to be missed, but it can ground on the wrong conductor — most often showing up as a unit that appears dead, or a recording missing your voice. If you swapped in your own cable, repeat with the boxed TRS cable as a controlled comparison; a changed result localizes that cable/connection combination rather than proving the unit's condition.
 
+3. **The quick unplug test.** Start a voicemail with everything connected, and talk. Halfway through, unplug the recording cable from RECAP's MIC jack and keep talking. Leave the rest of the chain alone. Play it back. If the second half sounds clearer, the change comes from the recording side, not your headset, the phone or RECAP's pass-through. Check that the recording cable goes into a **stereo microphone input** on the recorder, not a line input or a single headphone-and-mic combo port; see [Recording Device Compatibility](../getting-started/requirements.md#recording-device-compatibility). If callers hear a **hum or buzz** and the recorder is a laptop on its charger, repeat the test with the laptop on battery.
+
 If the jacks and TRS cable are correct and rung 3 still degrades the call, note
 which recorder/input is connected and the comparison result, then [contact support](../support.md).
 Support can help isolate the recording path, including unit behavior and loading;
