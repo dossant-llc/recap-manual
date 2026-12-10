@@ -66,10 +66,7 @@
 
 **If the caller is on the recording but your own voice is missing, check the
 recording input and the headset microphone path.** This symptom alone does not
-identify a fault. Earlier guidance said recorder bias powers S2 and carries your
-voice; that mechanism is not supported by the reviewed v40 artwork. See the
-[correction and pending validation](../getting-started/requirements.md#plug-in-power-and-voltage-validation-pending).
-Keep these supported setup checks:
+identify a fault. Check these setup points:
 
 - The recorder input is a **stereo MIC input (not LINE IN) that supplies plug-in power**. Your recorder's manual will say; see [Recording Device Compatibility](../getting-started/requirements.md#recording-device-compatibility).
 - Your headset has a **microphone on its cable**. Without one, your phone uses its own mic and your voice never reaches RECAP. See [Cause 1](far-end-audio.md#cause-1-most-common-no-microphone-on-the-headset-cable).

@@ -35,9 +35,11 @@ page is wrong. Facts that matter for customer copy:
    wiring tables or "the schematic shows". Turn a fact into an action.
 4. **No unsupported numbers or promises.** No "fixes 90%", no "all phones", no "lasts
    indefinitely". Don't claim a recorder works unless we recorded a call with it.
-5. **Plug-in power:** S2 doesn't need it. Until the bench test is done, keep the
-   supported setup wording ("stereo MIC input, plug-in power where supported") and
-   don't tell customers to switch it on or off for S2's sake. Never 48 V phantom.
+5. **Plug-in power:** S2 doesn't need it. Use Igor's approved wording (2026-12-10)
+   verbatim: "RECAP S2 requires no batteries, charging, or separate power supply. For
+   the recommended recording setup, use a stereo microphone input with plug-in power
+   enabled, where available. Never connect RECAP to phantom power." Don't explain why,
+   and don't tell customers to turn it off. Revisit only after the bench test.
 6. **Use the tools as they are now.** The menu is `recapmycalls.com/audio/`. The
    Scanner is at `/audio/scanner/` and checks inputs. Mic Check is at `/audio/rec/`
    and shows per-channel levels with processing off, so levels read lower than in
