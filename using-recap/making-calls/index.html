@@ -1038,12 +1038,12 @@
 
 <h2 id="how-recap-works">How RECAP Works</h2>
 <h3 id="what-recap-does">What RECAP Does</h3>
-<p>RECAP is a passive splitter. It sits between your phone and your headset, and it does two things at once:</p>
+<p>RECAP is a call recording adapter. It sits between your phone and your headset, and it does two things at once:</p>
 <ol>
 <li><strong>Passes call audio through to your headset</strong> — so you can talk normally, as if RECAP wasn't there.</li>
 <li><strong>Sends a separate recording output to your computer</strong> — this is where both sides of the conversation are captured for recording.</li>
 </ol>
-<p>These are two independent outputs. They carry different signals. Understanding this distinction is key to troubleshooting any audio issue.</p>
+<p>These are two separate paths carrying different signals, and they can still affect each other: what's plugged into the MIC jack can change how your caller hears you. Keeping the two apart in your head is the key to troubleshooting.</p>
 <p><strong>Audio flow:</strong></p>
 <pre class="mermaid"><code>flowchart LR
     Phone[📱 YOUR PHONE&lt;br/&gt;&lt;br/&gt;Phone call audio]
@@ -1074,7 +1074,7 @@
 <blockquote>
 <p><strong>This assumes your headset has a microphone on the cable.</strong> If it doesn't, your call device uses its own built-in microphone instead — so your caller hears you from wherever the phone is sitting, which can make you sound distant. If people tell you that you sound muffled, start here: <a href="../../troubleshooting/far-end-audio/">Callers Say I Sound Muffled or Distant</a>.</p>
 </blockquote>
-<p><strong>Example:</strong> You're on a call with a client. You hear their voice in both ears of your headset, they hear your voice through the headset mic. You talk normally. From a call quality perspective, RECAP itself changes nothing.</p>
+<p><strong>Example:</strong> You're on a call with a client. You hear their voice in both ears of your headset, they hear your voice through the headset mic. You talk normally. With nothing in the MIC jack, RECAP itself shouldn't change how the call sounds. With a recorder connected, use the unplug check above if callers notice a difference.</p>
 <p><strong>If you only hear in one ear through the headset pass-through, that is not the recording split.</strong> Compare the direct-headset baseline and complete chain to isolate the path; see <a href="../../troubleshooting/no-audio/#problem-only-hear-in-one-ear-headset">headset troubleshooting</a>.</p>
 <blockquote>
 <p>⚠️ <strong>If using a Lightning or USB-C adapter:</strong> Always connect the headset to RECAP first, then plug into the phone last. Your phone performs accessory detection at plug-in — if the headset isn't already in the chain, audio may route incorrectly. See <a href="../../troubleshooting/low-volume-noise/#problem-audio-routes-to-speaker-or-one-ear-with-lightningusb-c-adapter">Connection Order troubleshooting</a>.</p>
