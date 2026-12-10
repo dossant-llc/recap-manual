@@ -23,7 +23,7 @@
 **How to use Audacity:**
 
 1. Open Audacity
-2. Check input device at top: Should say "Microphone" or "RECAP"
+2. Check input device at top: Should be the input RECAP's cable is plugged into (for example "External Microphone", "Microphone" or "USB Audio Device"). RECAP itself never appears in the list
 3. Click red record button
 4. Make your call
 5. Click yellow stop button

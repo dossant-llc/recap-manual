@@ -31,7 +31,7 @@ A: Check the actual selected external input against the [compatibility checklist
 A: Not directly — mobile devices have combo ports, not stereo MIC IN. However, you can use a USB audio adapter (with stereo mic input) connected to your phone's USB-C or Lightning port. This adds a proper stereo input for RECAP. A plain Lightning or USB-C to 3.5mm *headphone* adapter is not enough here. That adapter is the fix for the phone you make calls **on**, not for the one you record **onto**.
 
 **Q: Will RECAP work with my computer?**
-A: The [scanner](https://recapmycalls.com/audio/) reports the selected capture path's channel capability. STEREO does not prove the complete chain works, and MONO calls for checking the selected input/mode before choosing an interface. Follow the [compatibility checklist](getting-started/requirements.md#compatibility-checklist) and [two-sided test](using-recap/making-calls.md#setup-and-two-sided-test).
+A: The [scanner](https://recapmycalls.com/audio/scanner/) reports the selected capture path's channel capability. STEREO does not prove the complete chain works, and MONO calls for checking the selected input/mode before choosing an interface. Follow the [compatibility checklist](getting-started/requirements.md#compatibility-checklist) and [two-sided test](using-recap/making-calls.md#setup-and-two-sided-test).
 
 **Q: What's the difference between MIC IN and LINE IN?**
 A: Use an external stereo microphone input with MIC mode and plug-in power where supported. Line-only operation is outside the supported setup; port color alone does not establish input capability. See [recorder requirements](getting-started/requirements.md#recording-device-compatibility).

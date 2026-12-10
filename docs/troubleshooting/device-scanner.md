@@ -18,7 +18,7 @@ flowchart TD
 
     Test2 -->|NO| TryHeadset[Compare direct baseline<br/>and RECAP chain<br/><br/>Check connections and routing<br/>No cause established yet]
 
-    Test2 -->|YES| Test3{Test 3: Device Scanner<br/><br/>Visit: recapmycalls.com/audio/<br/>Take screenshot<br/><br/>STEREO or MONO input?}
+    Test2 -->|YES| Test3{Test 3: Device Scanner<br/><br/>Visit: recapmycalls.com/audio/scanner/<br/>Take screenshot<br/><br/>STEREO or MONO input?}
 
     Test3 -->|MONO| USBAdapter[Check selected input<br/>and capture mode<br/><br/>If external input is confirmed mono,<br/>use a stereo mic input/interface<br/><br/>Scan does not establish<br/>unit condition]
 
@@ -39,7 +39,7 @@ flowchart TD
 
     Test4 -->|YES| Test5{Test 5: Recording Software<br/><br/>Correct mic selected?<br/>STEREO mode enabled?<br/><br/>Alternate participant phrases<br/>Check each recorded channel}
 
-    Test5 -->|Problems| FixSoftware[✅ Check settings:<br/><br/>- Select External Mic/RECAP<br/>- Enable STEREO recording<br/>- Close apps using mic]
+    Test5 -->|Problems| FixSoftware[✅ Check settings:<br/><br/>- Select the input RECAP is plugged into<br/>- Enable STEREO recording<br/>- Close apps using mic]
 
     Test5 -->|Works| Success[✅ Success!<br/><br/>Both voices captured<br/>on separate channels<br/>in this tested setup]
 

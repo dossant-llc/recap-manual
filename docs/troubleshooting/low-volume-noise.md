@@ -164,7 +164,7 @@ Settings → Sounds & Haptics → Headphone Safety → USB Accessories → "Forg
 
 **Diagnostic:**
 
-1. Run device scanner: <https://recapmycalls.com/audio/>
+1. Run device scanner: <https://recapmycalls.com/audio/scanner/>
 2. Most Macs show MONO only → USB adapter needed
 
 **Mac audio port types:**

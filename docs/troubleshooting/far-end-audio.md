@@ -36,7 +36,7 @@ Add exactly **one** link to the chain per rung, and leave a voicemail after each
 | **2** | Headset → RECAP → phone. Nothing in RECAP's MIC jack. | See [Cause 3: connection order](#cause-3-connection-order), and check the headset is in the pass-through jack rather than the MIC jack. |
 | **3** | Headset → RECAP → phone, **plus** the recording cable in RECAP's MIC jack. **Rebuild the whole chain and plug the phone in LAST** — don't just add the cable to what's already connected, or you'll break the connection order and get a misleading result. | The recording connection introduces the observed change; see [Cause 4 checks](#cause-4-wrong-jack-or-the-wrong-recording-cable) without treating them as a verdict. |
 
-**Sounds the same at every rung?** No added degradation was observed in that comparison. Call quality, signal strength, the room or the other line may be involved; an unchanged comparison does not certify every part or exclude intermittent behavior. Try the same test on a different phone or in a different location. If callers still say you sound muffled on a chain that tests clean at all three rungs, [contact support](../support.md) and say exactly that.
+**Sounds the same at every rung?** Then RECAP and the recording cable aren't changing how you sound. Look at signal strength, the room or the other person's line, and try the same test on a different phone or in a different location. If callers still say you sound muffled, [contact support](../support.md) and say exactly that.
 
 ---
 
@@ -86,7 +86,7 @@ Full explanation and the iPhone reset path: [Audio Routes to Speaker or One Ear 
 
 ### Cause 4: wrong jack, or the wrong recording cable
 
-This one only shows up at rung 3 — fine without the recording cable, worse with it. That comparison localizes a change introduced when the recording connection is added; it does not establish the cause. A wrong jack or cable is one possibility. The unit, recorder/input loading, contact or grounding interaction also remains possible until isolated. Start with two visible checks:
+This one only shows up at rung 3 — fine without the recording cable, worse with it. So something on the recording side is affecting your call. Check these three things:
 
 1. **The recording cable is in RECAP's MIC jack**, not the headset pass-through jack.
 2. **The recording cable is the 3-pole (TRS) cable that ships in the box.** Count the black bands on the plug: **2 bands = TRS (correct), 3 bands = TRRS (wrong)**. A 4-pole cable looks close enough to be missed, but it can ground on the wrong conductor — most often showing up as a unit that appears dead, or a recording missing your voice. If you swapped in your own cable, repeat with the boxed TRS cable as a controlled comparison; a changed result localizes that cable/connection combination rather than proving the unit's condition.
