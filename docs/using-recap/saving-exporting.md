@@ -50,6 +50,7 @@
 
 **Before recording:**
 
+- Check the recording laws where you and the other person are, and get permission when required
 - Close other apps that use microphone (Zoom, Skype, etc.)
 - Check input levels (speak and watch meter)
 - Make a 10-second test recording first

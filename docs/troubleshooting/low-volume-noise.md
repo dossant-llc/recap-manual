@@ -6,22 +6,22 @@
 
 **Solutions (try in order):**
 
-**1. ⭐ MOST COMMON: Audio input gain too low**
+**1. ⭐ Most common: audio input gain too low**
 
-This fixes 90% of low volume issues!
+Raise the input level step by step while watching both voices. Stop before the loudest peaks flatten.
 
 - **Windows:**
   1. Right-click speaker icon in taskbar
   2. Select "Recording devices"
   3. Double-click "Microphone"
   4. Go to "Levels" tab
-  5. Set "Microphone" slider to **100%**
-  6. If there's "Microphone Boost" option, try +20dB
+  5. Raise the "Microphone" slider step by step
+  6. If it's still too quiet at the top and there's a "Microphone Boost" option, add one step
 
 - **Mac:**
-  1. System Preferences → Sound
-  2. Click "Input" tab
-  3. Drag "Input volume" slider all the way to the right
+  1. System Settings → Sound
+  2. Click "Input"
+  3. Raise the "Input volume" slider step by step
 
 **2. Headset microphone position**
 
@@ -35,8 +35,9 @@ This fixes 90% of low volume issues!
 
 **4. Phone call volume**
 
-- During test call, increase phone volume with buttons
-- Affects how loud other person sounds in recording
+- The two voices can land at different levels in the recording. That alone doesn't point to a fault
+- During a test call, raise the phone's call volume with its buttons first: it sets how loud the caller is in the recording
+- [Mic Check](https://recapmycalls.com/audio/rec/) shows the true level, so bars may look lower than in other apps; don't raise gain just to fill the meter
 
 **5. Weak headset microphone**
 
@@ -51,7 +52,7 @@ This fixes 90% of low volume issues!
 
 **Cause:** When you plug a Lightning or USB-C adapter into your phone, the phone immediately performs accessory detection. It decides whether the accessory is "Headphones," "Headset," or something else (like "Dock speaker"). If the adapter is plugged in without a headset already connected through RECAP, the phone may lock into the wrong audio routing mode.
 
-This affects **all modern phones**:
+This can happen on iPhone and Android:
 - **iPhone (Lightning):** Decides "Headphones" vs "Dock speaker" at plug-in
 - **iPhone 15+ (USB-C):** Same detection behavior
 - **Android (USB-C):** Per the Android spec, USB-C audio adapters don't present audio endpoints until a device is detected and its impedance is measured
@@ -72,7 +73,7 @@ This affects **all modern phones**:
 3. Plug the adapter back in
 
 **iPhone reset (if it's still routing wrong):**
-Settings → Sounds & Haptics → Headphone Safety → USB Accessories → "Forget All" — then reconnect.
+Unplug the adapter, restart the phone, then reconnect in the order above.
 
 **If the order is right and it still misbehaves, check the adapter itself.** Many inexpensive adapters don't carry the microphone channel at all, which leaves your phone using its own built-in microphone — a common reason callers say you sound distant. Tested adapters: <https://recapmycalls.com/compatible-adapters-for-recap/>
 
@@ -91,7 +92,7 @@ Settings → Sounds & Haptics → Headphone Safety → USB Accessories → "Forg
 
 1. **Test headset directly with phone (no RECAP)**
    - Does it work?
-   - NO → Headset is incompatible, get different one
+   - NO → The problem is there without RECAP. Check the headset, phone adapter and app audio route first
    - YES → Continue to #2
 
 2. **Check connections**
@@ -102,9 +103,8 @@ Settings → Sounds & Haptics → Headphone Safety → USB Accessories → "Forg
 3. **Try different headset**
    - Confirms if it's headset compatibility issue
 
-4. **If none of above work**
-   - May be RECAP hardware defect
-   - [Contact support](../support.md) with test results
+4. **If none of the above work**
+   - [Contact support](../support.md) with these test results
 
 ---
 
@@ -123,6 +123,7 @@ Settings → Sounds & Haptics → Headphone Safety → USB Accessories → "Forg
 3. **Electrical interference**
    - Move RECAP away from power adapters, monitors
    - Don't let cables run parallel to power cords
+   - If you record to a laptop, unplug its charger and retest
 
 4. **Microphone gain too high (causing distortion)**
    - Lower gain to 70-80%

@@ -83,13 +83,13 @@ A: No supported configuration for splitters exists.
 ### Product Questions
 
 **Q: Is RECAP wireless/Bluetooth?**
-A: No. RECAP is a wired hardware adapter. Bluetooth has too much latency for real-time call recording.
+A: No. RECAP taps the audio in a wired headset cable, so a Bluetooth headset has nothing for it to tap.
 
 **Q: Can I use RECAP with a mixer or recording equipment?**
 A: Never use RECAP with +48V phantom power - it is outside the supported setup. For professional equipment, you may need a different interface.
 
 **Q: How long does RECAP last?**
-A: RECAP has no batteries or moving parts. With proper care, it should last indefinitely.
+A: RECAP has no batteries or moving parts. The jacks and cables are the parts that wear, so plug and unplug them gently.
 
 ---
 

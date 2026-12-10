@@ -14,7 +14,7 @@ These are two independent outputs. They carry different signals. Understanding t
 ```mermaid
 flowchart LR
     Phone[📱 YOUR PHONE<br/><br/>Phone call audio]
-    RECAP[⚡ RECAP S2<br/><br/>Converts to stereo mic:<br/>Channel 1 = Your voice<br/>Channel 2 = Their voice]
+    RECAP[⚡ RECAP S2<br/><br/>Stereo mic output:<br/>one channel = your voice<br/>other channel = their voice]
     Headset[🎧 HEADSET<br/><br/>You hear call<br/>in real-time]
     Computer[💻 COMPUTER<br/><br/>Records stereo input<br/>Saves both sides]
 
@@ -36,16 +36,17 @@ This is the most important thing to understand about RECAP. It has **two outputs
 
 #### Output 1: Pass-Through (Headset Jack)
 
-The pass-through sends your phone's call audio straight to your headset. RECAP does not modify, split, or process this signal in any way. It is **identical** to plugging your headset directly into your phone.
+The pass-through sends your phone's call audio straight to your headset. RECAP does not modify, split, or process this signal. It is wired straight through, the same as plugging your headset directly into your phone.
 
 - You hear the caller in **both ears**, same as without RECAP
 - The caller hears you through the headset mic, same as without RECAP
 - The audio is **mono** (same sound in left and right ear) — this is normal for phone calls
 - If you unplugged the recording cable and never connected a computer, the pass-through would still work exactly the same
+- **One exception:** what you plug into the MIC jack can change how your caller hears you. If callers hear you quieter or with a buzz only while recording, unplug the recording cable to check; see [Cause 4](../troubleshooting/far-end-audio.md#cause-4-wrong-jack-or-the-wrong-recording-cable).
 
 > **This assumes your headset has a microphone on the cable.** If it doesn't, your call device uses its own built-in microphone instead — so your caller hears you from wherever the phone is sitting, which can make you sound distant. If people tell you that you sound muffled, start here: [Callers Say I Sound Muffled or Distant](../troubleshooting/far-end-audio.md).
 
-**Example:** You're on a call with a client. You hear their voice in both ears of your headset, they hear your voice through the headset mic. You talk normally. From a call quality perspective, nothing has changed — RECAP is invisible.
+**Example:** You're on a call with a client. You hear their voice in both ears of your headset, they hear your voice through the headset mic. You talk normally. From a call quality perspective, RECAP itself changes nothing.
 
 **If you only hear in one ear through the headset pass-through, that is not the recording split.** Compare the direct-headset baseline and complete chain to isolate the path; see [headset troubleshooting](../troubleshooting/no-audio.md#problem-only-hear-in-one-ear-headset).
 
@@ -107,7 +108,7 @@ symptom and test result; the failure alone does not establish which part is at f
 | Connection | Interface |
 |---|---|
 | Phone plug / headset pass-through | 3.5 mm TRRS, AHJ/CTIA headset path |
-| Recording output (MIC jack) | 3.5 mm TRS: Tip carries phone/caller audio, Ring carries headset-mic audio, Sleeve is common ground on reviewed v40 artwork |
+| Recording output (MIC jack) | 3.5 mm TRS stereo: one voice per channel, shared ground. Which shows as left or right depends on your recorder |
 | Recorder setup | External stereo MIC input, MIC mode and plug-in power where supported |
 
 Both recording paths appear AC-coupled in the archived v40 artwork. Earlier bias-power,

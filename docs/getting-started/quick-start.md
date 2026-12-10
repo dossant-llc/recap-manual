@@ -48,11 +48,11 @@ Phone ──→ RECAP ──→ Headset
 **Pass-through test:**
 
 1. Make a test call on your phone
-2. **Can you hear the call clearly in your headset?**
+2. **Can you hear the caller clearly in your headset, and can they hear you clearly?**
 
 **Results:**
 
-- ✅ **YES** → The headset playback path passed this test. The recording channels remain untested; continue to Step 3.
+- ✅ **YES** → The headset path (hearing and being heard) passed this test. The recording channels remain untested; continue to Step 3.
 - ❌ **NO** → Compare with the direct-headset baseline in Step 1, then check connections, adapter and app routing. This does not identify a cause; [contact support](../support.md) if it remains unresolved.
 
 ---

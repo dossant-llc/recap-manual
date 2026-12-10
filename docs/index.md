@@ -1,6 +1,6 @@
 # RECAP S2 User Manual
 
-**Record both sides of any call — phone, computer, or tablet**
+**Record both sides of your calls — phone, computer, or tablet**
 
 Version 4.0 | © 2025 Dossant LLC | www.RecapMyCalls.com
 
