@@ -46,8 +46,11 @@ page is wrong. Facts that matter for customer copy:
    other apps.
 7. **Plain words.** Write what a customer can do. Don't use hedging that only a
    lawyer can act on.
-8. **Jack names:** keep the names the manual uses (headset jack, MIC jack) and use them
-   the same way on every page. They should match what's printed on the unit; check
-   the case before renaming anything.
+8. **Jack names:** the S2 case has no printed labels (Igor, 2026-12-10), so the
+   manual's names are the only names customers see. Use them the same way on every
+   page: the **phone plug** (into the phone or its adapter), the **headset jack**, and
+   the **MIC jack** (to the recorder). Say which jack is which by position or with the
+   labelled product photo, never by a printed label. CALL / HEADSET / RECORD are internal
+   schematic names: don't use them in the manual.
 
 9. **Internal notes stay unpublished.** MkDocs publishes every `.md` under `docs/`. Put internal notes outside `docs/`, or add them to `exclude_docs` in `mkdocs.yml`.
