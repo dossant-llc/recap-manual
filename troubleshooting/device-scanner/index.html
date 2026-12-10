@@ -1318,7 +1318,7 @@
 
     Test2 --&gt;|NO| TryHeadset[Compare direct baseline&lt;br/&gt;and RECAP chain&lt;br/&gt;&lt;br/&gt;Check connections and routing&lt;br/&gt;No cause established yet]
 
-    Test2 --&gt;|YES| Test3{Test 3: Device Scanner&lt;br/&gt;&lt;br/&gt;Visit: recapmycalls.com/audio/&lt;br/&gt;Take screenshot&lt;br/&gt;&lt;br/&gt;STEREO or MONO input?}
+    Test2 --&gt;|YES| Test3{Test 3: Device Scanner&lt;br/&gt;&lt;br/&gt;Visit: recapmycalls.com/audio/scanner/&lt;br/&gt;Take screenshot&lt;br/&gt;&lt;br/&gt;STEREO or MONO input?}
 
     Test3 --&gt;|MONO| USBAdapter[Check selected input&lt;br/&gt;and capture mode&lt;br/&gt;&lt;br/&gt;If external input is confirmed mono,&lt;br/&gt;use a stereo mic input/interface&lt;br/&gt;&lt;br/&gt;Scan does not establish&lt;br/&gt;unit condition]
 
@@ -1339,7 +1339,7 @@
 
     Test4 --&gt;|YES| Test5{Test 5: Recording Software&lt;br/&gt;&lt;br/&gt;Correct mic selected?&lt;br/&gt;STEREO mode enabled?&lt;br/&gt;&lt;br/&gt;Alternate participant phrases&lt;br/&gt;Check each recorded channel}
 
-    Test5 --&gt;|Problems| FixSoftware[✅ Check settings:&lt;br/&gt;&lt;br/&gt;- Select External Mic/RECAP&lt;br/&gt;- Enable STEREO recording&lt;br/&gt;- Close apps using mic]
+    Test5 --&gt;|Problems| FixSoftware[✅ Check settings:&lt;br/&gt;&lt;br/&gt;- Select the input RECAP is plugged into&lt;br/&gt;- Enable STEREO recording&lt;br/&gt;- Close apps using mic]
 
     Test5 --&gt;|Works| Success[✅ Success!&lt;br/&gt;&lt;br/&gt;Both voices captured&lt;br/&gt;on separate channels&lt;br/&gt;in this tested setup]
 
