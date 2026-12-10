@@ -30,12 +30,12 @@ flowchart TD
 
     Test3C -->|NO| FixBaseline[⚠️ Fix Computer Setup<br/><br/>Baseline stereo test failed.<br/>Check input and recording mode.<br/><br/>Check:<br/>• Using MIC IN port not LINE IN<br/>• Recording software set to STEREO<br/>• Correct input device selected]
 
-    Test3C -->|YES or No stereo mic| Test4{Test 4: Audio Input Gain<br/><br/>Windows: Recording devices<br/>→ Microphone → Properties<br/>→ Levels → Set to 100%<br/><br/>Mac: System Preferences<br/>→ Sound → Input<br/>→ Drag slider right<br/><br/>Alternating test phrases:<br/>corresponding channels moving?}
+    Test3C -->|YES or No stereo mic| Test4{Test 4: Audio Input Gain<br/><br/>Windows: Recording devices<br/>→ Microphone → Properties<br/>→ Levels → raise step by step<br/><br/>Mac: System Settings<br/>→ Sound → Input<br/>→ Raise slider step by step<br/><br/>Alternating test phrases:<br/>corresponding channels moving?}
 
     FixInterference --> Test3C
     FixBaseline --> Test4
 
-    Test4 -->|NO movement| FixGain[✅ Increase gain to 100%<br/><br/>Retest both channels<br/><br/>Also check: correct<br/>input device selected?]
+    Test4 -->|NO movement| FixGain[✅ Raise gain step by step<br/><br/>Retest both channels<br/><br/>Also check: correct<br/>input device selected?]
 
     Test4 -->|YES| Test5{Test 5: Recording Software<br/><br/>Correct mic selected?<br/>STEREO mode enabled?<br/><br/>Alternate participant phrases<br/>Check each recorded channel}
 
@@ -68,7 +68,7 @@ flowchart TD
 2. Follow each test in order
 3. Yellow boxes = Action needed (fix something)
 4. Green box = Success!
-5. Red boxes = Stop and get different equipment
+5. Red boxes = fix this before going further
 
 ---
 
@@ -97,11 +97,12 @@ flowchart TD
 
 ### How to Fix Interference
 
-**Option 1: Via Audio Scanner (if supported)**
+**Option 1: Mic Check**
 
-- Use the toggle switches in the expanded device view
-- Turn OFF Echo Cancellation, Noise Suppression, and Auto Gain Control
-- Adjust gain sliders to desired level (usually 80-100%)
+- Open [Mic Check](https://recapmycalls.com/audio/rec/) and select your recording input
+- Audio processing (Echo Cancellation, Noise Suppression, Auto Gain Control) is turned off automatically, so levels may look lower than in other apps. That's normal; don't raise gain just to fill the meter
+- Speak one at a time and watch each channel
+- Your recording app has its own settings: turn these features off there too
 
 **Option 2: Via Operating System Settings**
 
@@ -111,19 +112,19 @@ flowchart TD
 2. Go to "Recording" tab
 3. Select the device → "Properties"
 4. **Enhancements tab** → Check "Disable all enhancements" OR uncheck specific features
-5. **Levels tab** → Set microphone to 80-100%
+5. **Levels tab** → raise the microphone level step by step
 6. Click OK
 
 **Mac:**
 
-1. System Preferences → Sound → Input
+1. System Settings → Sound → Input
 2. Select the device
 3. **Note:** Mac has fewer audio processing options than Windows
 4. If issues persist, check the selected external input, gain and processing with the two-sided test before considering an interface change
 
-### Using the VU Meters
+### Using the Level Meters
 
-While on the scanner page with device expanded:
+In [Mic Check](https://recapmycalls.com/audio/rec/):
 
 1. Make a short test call with REC capturing the connected external stereo input.
 2. Say a phrase into the headset mic while the other participant pauses; watch which channel responds.
@@ -211,8 +212,8 @@ If baseline test failed, fix these issues:
 - If using USB adapter, select "USB Audio Device" not "Realtek"
 
 **Check gain:**
-- Windows: Sounds → Recording → Device → Properties → Levels → 80-100%
-- Mac: System Preferences → Sound → Input → Input volume slider to right
+- Windows: Sounds → Recording → Device → Properties → Levels → raise step by step
+- Mac: System Settings → Sound → Input → raise the Input volume slider step by step
 
 ---
 
@@ -296,7 +297,7 @@ If the ones on the guide aren't available where you are, look for:
 
 - USB adapters with only LINE IN
 - USB adapters with only MONO mic input (1 channel)
-- Bluetooth adapters (too much latency for real-time)
+- Bluetooth adapters (no wired stereo mic input)
 
 ---
 

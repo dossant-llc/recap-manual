@@ -1,0 +1,49 @@
+# Rules for writing this manual
+
+This file is not published, because MkDocs builds only `docs/`. Read it before
+editing any page, and that includes AI agents. Then run an adversarial review of
+the change against these rules.
+
+## Ground truth
+
+The facts come from the production S2 schematic, as an internal reference in the
+dossant-llc monorepo: `projects/recap/docs/s2-signal-path.md`. The support doctrine
+is `projects/recap/RECAP_SUPPORT_AGENT.md`. If a page disagrees with either one, the
+page is wrong. Facts that matter for customer copy:
+
+- S2 is passive: no battery, no chips, nothing to charge or power.
+- The headset path is wired straight through. S2 doesn't process call audio.
+- The recording output puts one voice on each channel. S2 can't mix them. If both
+  voices are on both channels, something after S2 mixed them (a mono input, mono
+  mode, or audio processing).
+- What's plugged into the MIC jack is connected to the live call's microphone line.
+  A mono plug or input, a combo port, noisy plug-in power or a ground loop can change
+  how the caller hears the customer.
+- The caller's recording level follows the phone's call volume.
+- Nothing can detect "RECAP is plugged in". A still meter only means no audio is
+  arriving.
+- Recorders and USB adapters can swap left and right.
+
+## Copy rules
+
+1. **Never promise which channel is which.** Tell customers to check with a short
+   test recording.
+2. **No fault verdicts.** Don't write "defective", "incompatible, get a different
+   one" or "the headset is the issue". Say what the test isolates and what to check
+   next. Leave the warranty decision to support.
+3. **No circuit details.** No component values, dB figures, net names, Tip/Ring
+   wiring tables or "the schematic shows". Turn a fact into an action.
+4. **No unsupported numbers or promises.** No "fixes 90%", no "all phones", no "lasts
+   indefinitely". Don't claim a recorder works unless we recorded a call with it.
+5. **Plug-in power:** S2 doesn't need it. Until the bench test is done, keep the
+   supported setup wording ("stereo MIC input, plug-in power where supported") and
+   don't tell customers to switch it on or off for S2's sake. Never 48 V phantom.
+6. **Use the tools as they are now.** The menu is `recapmycalls.com/audio/`. The
+   Scanner is at `/audio/scanner/` and checks inputs. Mic Check is at `/audio/rec/`
+   and shows per-channel levels with processing off, so levels read lower than in
+   other apps.
+7. **Plain words.** Write what a customer can do. Don't use hedging that only a
+   lawyer can act on.
+8. **Jack names:** keep the names the manual uses (headset jack, MIC jack) and use them
+   the same way on every page. They should match what's printed on the unit; check
+   the case before renaming anything.
