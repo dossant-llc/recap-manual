@@ -805,10 +805,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#using-the-vu-meters" class="md-nav__link">
+  <a href="#using-the-level-meters" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Using the VU Meters
+        Using the Level Meters
       
     </span>
   </a>
@@ -1121,10 +1121,10 @@
 </li>
         
           <li class="md-nav__item">
-  <a href="#using-the-vu-meters" class="md-nav__link">
+  <a href="#using-the-level-meters" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Using the VU Meters
+        Using the Level Meters
       
     </span>
   </a>
@@ -1330,12 +1330,12 @@
 
     Test3C --&gt;|NO| FixBaseline[⚠️ Fix Computer Setup&lt;br/&gt;&lt;br/&gt;Baseline stereo test failed.&lt;br/&gt;Check input and recording mode.&lt;br/&gt;&lt;br/&gt;Check:&lt;br/&gt;• Using MIC IN port not LINE IN&lt;br/&gt;• Recording software set to STEREO&lt;br/&gt;• Correct input device selected]
 
-    Test3C --&gt;|YES or No stereo mic| Test4{Test 4: Audio Input Gain&lt;br/&gt;&lt;br/&gt;Windows: Recording devices&lt;br/&gt;→ Microphone → Properties&lt;br/&gt;→ Levels → Set to 100%&lt;br/&gt;&lt;br/&gt;Mac: System Preferences&lt;br/&gt;→ Sound → Input&lt;br/&gt;→ Drag slider right&lt;br/&gt;&lt;br/&gt;Alternating test phrases:&lt;br/&gt;corresponding channels moving?}
+    Test3C --&gt;|YES or No stereo mic| Test4{Test 4: Audio Input Gain&lt;br/&gt;&lt;br/&gt;Windows: Recording devices&lt;br/&gt;→ Microphone → Properties&lt;br/&gt;→ Levels → raise step by step&lt;br/&gt;&lt;br/&gt;Mac: System Settings&lt;br/&gt;→ Sound → Input&lt;br/&gt;→ Raise slider step by step&lt;br/&gt;&lt;br/&gt;Alternating test phrases:&lt;br/&gt;corresponding channels moving?}
 
     FixInterference --&gt; Test3C
     FixBaseline --&gt; Test4
 
-    Test4 --&gt;|NO movement| FixGain[✅ Increase gain to 100%&lt;br/&gt;&lt;br/&gt;Retest both channels&lt;br/&gt;&lt;br/&gt;Also check: correct&lt;br/&gt;input device selected?]
+    Test4 --&gt;|NO movement| FixGain[✅ Raise gain step by step&lt;br/&gt;&lt;br/&gt;Retest both channels&lt;br/&gt;&lt;br/&gt;Also check: correct&lt;br/&gt;input device selected?]
 
     Test4 --&gt;|YES| Test5{Test 5: Recording Software&lt;br/&gt;&lt;br/&gt;Correct mic selected?&lt;br/&gt;STEREO mode enabled?&lt;br/&gt;&lt;br/&gt;Alternate participant phrases&lt;br/&gt;Check each recorded channel}
 
@@ -1366,7 +1366,7 @@
 <li>Follow each test in order</li>
 <li>Yellow boxes = Action needed (fix something)</li>
 <li>Green box = Success!</li>
-<li>Red boxes = Stop and get different equipment</li>
+<li>Red boxes = fix this before going further</li>
 </ol>
 <hr />
 <h2 id="test-3b-checking-device-settings-critical">Test 3B: Checking Device Settings (Critical!)</h2>
@@ -1391,11 +1391,12 @@
 <li>Audio dropouts or distortion</li>
 </ul>
 <h3 id="how-to-fix-interference">How to Fix Interference</h3>
-<p><strong>Option 1: Via Audio Scanner (if supported)</strong></p>
+<p><strong>Option 1: Mic Check</strong></p>
 <ul>
-<li>Use the toggle switches in the expanded device view</li>
-<li>Turn OFF Echo Cancellation, Noise Suppression, and Auto Gain Control</li>
-<li>Adjust gain sliders to desired level (usually 80-100%)</li>
+<li>Open <a href="https://recapmycalls.com/audio/rec/">Mic Check</a> and select your recording input</li>
+<li>Audio processing (Echo Cancellation, Noise Suppression, Auto Gain Control) is turned off automatically, so levels may look lower than in other apps. That's normal; don't raise gain just to fill the meter</li>
+<li>Speak one at a time and watch each channel</li>
+<li>Your recording app has its own settings: turn these features off there too</li>
 </ul>
 <p><strong>Option 2: Via Operating System Settings</strong></p>
 <p><strong>Windows:</strong></p>
@@ -1404,18 +1405,18 @@
 <li>Go to "Recording" tab</li>
 <li>Select the device → "Properties"</li>
 <li><strong>Enhancements tab</strong> → Check "Disable all enhancements" OR uncheck specific features</li>
-<li><strong>Levels tab</strong> → Set microphone to 80-100%</li>
+<li><strong>Levels tab</strong> → raise the microphone level step by step</li>
 <li>Click OK</li>
 </ol>
 <p><strong>Mac:</strong></p>
 <ol>
-<li>System Preferences → Sound → Input</li>
+<li>System Settings → Sound → Input</li>
 <li>Select the device</li>
 <li><strong>Note:</strong> Mac has fewer audio processing options than Windows</li>
 <li>If issues persist, check the selected external input, gain and processing with the two-sided test before considering an interface change</li>
 </ol>
-<h3 id="using-the-vu-meters">Using the VU Meters</h3>
-<p>While on the scanner page with device expanded:</p>
+<h3 id="using-the-level-meters">Using the Level Meters</h3>
+<p>In <a href="https://recapmycalls.com/audio/rec/">Mic Check</a>:</p>
 <ol>
 <li>Make a short test call with REC capturing the connected external stereo input.</li>
 <li>Say a phrase into the headset mic while the other participant pauses; watch which channel responds.</li>
@@ -1483,8 +1484,8 @@ RECAP uses.</p>
 - Don't use "Default" - explicitly select the stereo-capable device
 - If using USB adapter, select "USB Audio Device" not "Realtek"</p>
 <p><strong>Check gain:</strong>
-- Windows: Sounds → Recording → Device → Properties → Levels → 80-100%
-- Mac: System Preferences → Sound → Input → Input volume slider to right</p>
+- Windows: Sounds → Recording → Device → Properties → Levels → raise step by step
+- Mac: System Settings → Sound → Input → raise the Input volume slider step by step</p>
 <hr />
 <h2 id="the-usb-adapter-solution">The USB Adapter Solution</h2>
 <h3 id="when-you-need-it">When You Need It</h3>
@@ -1549,7 +1550,7 @@ deliberately doesn't name models, so the two can't drift apart.</p>
 <ul>
 <li>USB adapters with only LINE IN</li>
 <li>USB adapters with only MONO mic input (1 channel)</li>
-<li>Bluetooth adapters (too much latency for real-time)</li>
+<li>Bluetooth adapters (no wired stereo mic input)</li>
 </ul>
 <hr />
 

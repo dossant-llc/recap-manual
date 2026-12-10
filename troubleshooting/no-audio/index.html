@@ -928,6 +928,7 @@
 <p><strong>Symptom:</strong> Recording file is silent or shows flat waveform</p>
 <blockquote>
 <p><strong>Is this about your recording, or about the live call?</strong> Everything on this page is about what lands in the <em>recording</em>. If your problem is that <strong>callers say you sound muffled or distant while you're talking</strong>, that's a different signal path with different tests — see <a href="../far-end-audio/">Callers Say I Sound Muffled or Distant</a>.</p>
+<p><strong>A still meter means no audio is reaching the input right now. It doesn't show whether RECAP is connected.</strong> Check with a call in progress: have each person speak, and confirm the cable is in RECAP's MIC jack, before concluding anything. Your voice only reaches RECAP while the phone is using the headset mic.</p>
 </blockquote>
 <p><strong>Work through the <a href="../device-scanner/">diagnostic flowchart</a>. These are checks, not a diagnosis from silence alone:</strong></p>
 <ol>
@@ -939,13 +940,13 @@
 <li>
 <p><strong>Audio input gain too low/muted</strong></p>
 </li>
-<li>Windows: Right-click speaker icon → Recording devices → Microphone → Properties → Levels → Set to <strong>100%</strong></li>
-<li>Mac: System Preferences → Sound → Input → Drag slider all the way right</li>
+<li>Windows: Right-click speaker icon → Recording devices → Microphone → Properties → Levels → raise the level step by step until both voices show clearly</li>
+<li>Mac: System Settings → Sound → Input → raise the Input volume slider step by step</li>
 <li>
-<p>Speak into headset - do you see level meter moving?</p>
+<p>During a call, speak into the headset - does the level meter move?</p>
 </li>
 <li>
-<p><strong>Headset incompatible with phone</strong></p>
+<p><strong>Headset not working with the phone</strong></p>
 </li>
 <li>Test headset directly with phone (no RECAP)</li>
 <li>
@@ -972,7 +973,7 @@
 <ol>
 <li><strong>Headset plugged into wrong jack</strong></li>
 <li>RECAP has two output jacks: the headset pass-through and the MIC recording output</li>
-<li>If your headset is in the MIC jack, you'll hear the stereo split (one side per ear) instead of normal call audio</li>
+<li>If your headset is in the MIC jack, you'll hear the caller faintly in one ear at most, and your headset mic won't work</li>
 <li>
 <p>Move the headset to the pass-through jack</p>
 </li>
@@ -989,7 +990,7 @@
 </li>
 <li>Test the headset directly in your phone (no RECAP)</li>
 <li>
-<p>If it's still one ear, the headset is the issue</p>
+<p>If it's still one ear, the problem is there without RECAP: check the headset and adapter</p>
 </li>
 <li>
 <p><strong>Phone adapter issue</strong></p>
@@ -1026,7 +1027,7 @@ Keep these supported setup checks:</p>
 <p><strong>Echo cancellation or noise suppression enabled</strong></p>
 </li>
 <li>These features can merge or suppress one channel</li>
-<li>Run the scanner, expand your device, and disable Echo Cancellation and Noise Suppression</li>
+<li><a href="https://recapmycalls.com/audio/rec/">Mic Check</a> opens your input with these already off; turn them off in your recording app too</li>
 <li>
 <p>See <a href="../device-scanner/">Device Scanner guide</a> for details</p>
 </li>

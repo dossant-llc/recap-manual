@@ -996,24 +996,24 @@
 <p>⚠️ <strong>This is about your recording.</strong> If your <em>callers</em> say you sound faint, quiet, or distant during the call, that's a different signal path and none of the gain settings below will fix it — see <a href="../far-end-audio/">Callers Say I Sound Muffled or Distant</a>.</p>
 </blockquote>
 <p><strong>Solutions (try in order):</strong></p>
-<p><strong>1. ⭐ MOST COMMON: Audio input gain too low</strong></p>
-<p>This fixes 90% of low volume issues!</p>
+<p><strong>1. ⭐ Most common: audio input gain too low</strong></p>
+<p>Raise the input level step by step while watching both voices. Stop before the loudest peaks flatten.</p>
 <ul>
 <li><strong>Windows:</strong></li>
 <li>Right-click speaker icon in taskbar</li>
 <li>Select "Recording devices"</li>
 <li>Double-click "Microphone"</li>
 <li>Go to "Levels" tab</li>
-<li>Set "Microphone" slider to <strong>100%</strong></li>
+<li>Raise the "Microphone" slider step by step</li>
 <li>
-<p>If there's "Microphone Boost" option, try +20dB</p>
+<p>If it's still too quiet at the top and there's a "Microphone Boost" option, add one step</p>
 </li>
 <li>
 <p><strong>Mac:</strong></p>
 </li>
-<li>System Preferences → Sound</li>
-<li>Click "Input" tab</li>
-<li>Drag "Input volume" slider all the way to the right</li>
+<li>System Settings → Sound</li>
+<li>Click "Input"</li>
+<li>Raise the "Input volume" slider step by step</li>
 </ul>
 <p><strong>2. Headset microphone position</strong></p>
 <ul>
@@ -1027,8 +1027,9 @@
 </ul>
 <p><strong>4. Phone call volume</strong></p>
 <ul>
-<li>During test call, increase phone volume with buttons</li>
-<li>Affects how loud other person sounds in recording</li>
+<li>The two voices can land at different levels in the recording. That alone doesn't point to a fault</li>
+<li>During a test call, raise the phone's call volume with its buttons first: it sets how loud the caller is in the recording</li>
+<li><a href="https://recapmycalls.com/audio/rec/">Mic Check</a> shows the true level, so bars may look lower than in other apps; don't raise gain just to fill the meter</li>
 </ul>
 <p><strong>5. Weak headset microphone</strong></p>
 <ul>
@@ -1039,7 +1040,7 @@
 <h3 id="problem-audio-routes-to-speaker-or-one-ear-with-lightningusb-c-adapter">Problem: Audio Routes to Speaker or One Ear with Lightning/USB-C Adapter</h3>
 <p><strong>Symptom:</strong> Audio plays through phone speaker instead of headset, or only one ear works — but only when using a Lightning or USB-C to 3.5mm adapter.</p>
 <p><strong>Cause:</strong> When you plug a Lightning or USB-C adapter into your phone, the phone immediately performs accessory detection. It decides whether the accessory is "Headphones," "Headset," or something else (like "Dock speaker"). If the adapter is plugged in without a headset already connected through RECAP, the phone may lock into the wrong audio routing mode.</p>
-<p>This affects <strong>all modern phones</strong>:
+<p>This can happen on iPhone and Android:
 - <strong>iPhone (Lightning):</strong> Decides "Headphones" vs "Dock speaker" at plug-in
 - <strong>iPhone 15+ (USB-C):</strong> Same detection behavior
 - <strong>Android (USB-C):</strong> Per the Android spec, USB-C audio adapters don't present audio endpoints until a device is detected and its impedance is measured</p>
@@ -1058,7 +1059,7 @@
 <li>Plug the adapter back in</li>
 </ol>
 <p><strong>iPhone reset (if it's still routing wrong):</strong>
-Settings → Sounds &amp; Haptics → Headphone Safety → USB Accessories → "Forget All" — then reconnect.</p>
+Unplug the adapter, restart the phone, then reconnect in the order above.</p>
 <p><strong>If the order is right and it still misbehaves, check the adapter itself.</strong> Many inexpensive adapters don't carry the microphone channel at all, which leaves your phone using its own built-in microphone — a common reason callers say you sound distant. Tested adapters: <a href="https://recapmycalls.com/compatible-adapters-for-recap/">https://recapmycalls.com/compatible-adapters-for-recap/</a></p>
 <p><strong>References:</strong></p>
 <ul>
@@ -1072,7 +1073,7 @@ Settings → Sounds &amp; Haptics → Headphone Safety → USB Accessories → "
 <ol>
 <li><strong>Test headset directly with phone (no RECAP)</strong></li>
 <li>Does it work?</li>
-<li>NO → Headset is incompatible, get different one</li>
+<li>NO → The problem is there without RECAP. Check the headset, phone adapter and app audio route first</li>
 <li>
 <p>YES → Continue to #2</p>
 </li>
@@ -1091,10 +1092,9 @@ Settings → Sounds &amp; Haptics → Headphone Safety → USB Accessories → "
 <p>Confirms if it's headset compatibility issue</p>
 </li>
 <li>
-<p><strong>If none of above work</strong></p>
+<p><strong>If none of the above work</strong></p>
 </li>
-<li>May be RECAP hardware defect</li>
-<li><a href="../../support/">Contact support</a> with test results</li>
+<li><a href="../../support/">Contact support</a> with these test results</li>
 </ol>
 <hr />
 <h3 id="problem-static-noise-or-interference">Problem: Static, Noise, or Interference</h3>
@@ -1116,8 +1116,9 @@ Settings → Sounds &amp; Haptics → Headphone Safety → USB Accessories → "
 <p><strong>Electrical interference</strong></p>
 </li>
 <li>Move RECAP away from power adapters, monitors</li>
+<li>Don't let cables run parallel to power cords</li>
 <li>
-<p>Don't let cables run parallel to power cords</p>
+<p>If you record to a laptop, unplug its charger and retest</p>
 </li>
 <li>
 <p><strong>Microphone gain too high (causing distortion)</strong></p>
