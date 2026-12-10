@@ -13,7 +13,14 @@ These are two separate paths carrying different signals, and they can still affe
 >
 > ![RECAP S2 setup: phone plug into the phone adapter (D), headset into the end jack (A), recording cable from the side jack (C) to the computer's adapter (B)](../assets/images/product/recap-s2-setup.svg)
 >
-> **A** headset into the end jack · **B** recording adapter into your computer · **C** recording cable from the side (MIC) jack to B · **D** S2 into the phone adapter, then the phone **last**
+> | | Part | Where it goes |
+> |---|---|---|
+> | **A** | Wired earbuds or headset, with a mic on the cable | the end jack, in line with the plug |
+> | **B** | Computer adapter (stereo mic input) | your computer |
+> | **C** | Audio cable (the boxed TRS cable) | from the side (MIC) jack to B |
+> | **D** | Phone adapter (Lightning or USB-C), if your phone has no headphone jack | between the phone plug and your phone |
+>
+> Start with the earbuds. Connect your phone **last**.
 
 **Audio flow:**
 
