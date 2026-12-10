@@ -15,7 +15,7 @@ A: A device with an AHJ/CTIA 3.5mm TRRS headset path is a candidate. A working h
 A: Yes, as the **call device**. If your computer has a combo headset jack (common on laptops), RECAP plugs into it and you take Zoom, Teams or other calls through your headset. The recording itself goes to a **separate recording device** whose input is a stereo microphone input with plug-in power. See the Zoom question below.
 
 **Q: Do I need batteries?**
-A: No batteries are required. Use the supported external stereo MIC-mode setup with plug-in power where supported. Earlier explanations that recorder bias powers S2 were not adequately supported; see the [correction and pending validation](getting-started/requirements.md#plug-in-power-and-voltage-validation-pending).
+A: No. RECAP S2 requires no batteries, charging, or separate power supply. For the recommended recording setup, use a stereo microphone input with plug-in power enabled, where available. Never connect RECAP to phantom power.
 
 ---
 

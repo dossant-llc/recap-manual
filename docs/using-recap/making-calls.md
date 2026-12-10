@@ -111,11 +111,7 @@ symptom and test result; the failure alone does not establish which part is at f
 | Recording output (MIC jack) | 3.5 mm TRS stereo: one voice per channel, shared ground. Which shows as left or right depends on your recorder |
 | Recorder setup | External stereo MIC input, MIC mode and plug-in power where supported |
 
-Both recording paths appear AC-coupled in the archived v40 artwork. Earlier bias-power,
-impedance and voltage statements did not establish a validated interface specification;
-see [the corrected requirements and pending validation](../getting-started/requirements.md#plug-in-power-and-voltage-validation-pending).
-No batteries are required. Do not infer a safe interface voltage from a component
-rating, or use 48 V phantom power. Use the two-sided test to establish the channel
-assignment in your actual recording.
+RECAP S2 requires no batteries, charging, or separate power supply. For the recommended recording setup, use a stereo microphone input with plug-in power enabled, where available. Never connect RECAP to phantom power. See [Power](../getting-started/requirements.md#power).
+Use the two-sided test to see which channel is which in your actual recording.
 
 ---

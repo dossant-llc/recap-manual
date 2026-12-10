@@ -148,27 +148,14 @@ not this stereo recording input. Using a second mobile device as REC requires a
 stereo microphone interface supported by that device and recording app; a connector
 adapter alone is insufficient.
 
-#### Plug-in power and voltage: validation pending
+#### Power
 
-Earlier versions of this manual said recorder bias powers S2 and specified a **2 V
-maximum**. That explanation and limit were not adequately supported. Review of the
-archived **S2 v40** fabrication artwork shows a passive resistor/capacitor circuit
-with a series coupling capacitor on **each** recording channel. This conflicts
-with the earlier DC-power explanation. Revision applicability and bench validation
-remain open; we have not established a validated S2 interface voltage range.
+RECAP S2 requires no batteries, charging, or separate power supply. For the recommended recording setup, use a stereo microphone input with plug-in power enabled, where available. Never connect RECAP to phantom power.
 
-Keep the documented stereo MIC-mode / plug-in-power setup while validation is
-pending. A capacitor's **10 V component rating does not establish a 10 V safe
-interface limit**, and this correction does not validate line-only inputs or higher
-voltages. Do not connect phantom power.
-
-For example, the [Zoom H1essential manual](https://zoomcorp.com/manuals/h1essential-en/)
-specifies a stereo mini input, 2 kΩ impedance and 2.5 V plug-in power. The
-[H4essential manual](https://zoomcorp.com/manuals/h4essential-en/) specifies a stereo
-mini input, at least 2 kΩ and selectable plug-in power, without establishing its
-voltage. These are **specification-based candidates**, subject to the open S2
-interface validation. No exact-model RECAP physical test or complete iPhone/Teams
-chain test has been established for these examples. They are not certified setups.
+Recorders whose manuals list a stereo mini mic input with plug-in power, such as the
+[Zoom H1essential](https://zoomcorp.com/manuals/h1essential-en/) and
+[H4essential](https://zoomcorp.com/manuals/h4essential-en/), match these requirements
+on paper. We haven't tested them with RECAP.
 
 ---
 
@@ -184,7 +171,7 @@ chain test has been established for these examples. They are not certified setup
 
 - Professional mixer equipment
 - **Never connect RECAP to phantom power.** It is different from microphone plug-in power.
-- See the [pending voltage validation](#plug-in-power-and-voltage-validation-pending); no numerical S2 interface limit is established here.
+- See [Power](#power).
 
 **⚠️ Mobile devices as recorder (requires USB adapter)**
 
