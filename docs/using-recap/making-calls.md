@@ -9,6 +9,12 @@ RECAP is a call recording adapter. It sits between your phone and your headset, 
 
 These are two separate paths carrying different signals, and they can still affect each other: what's plugged into the MIC jack can change how your caller hears you. Keeping the two apart in your head is the key to troubleshooting.
 
+> **Which jack is which?** The case has no printed labels. The **phone plug** sticks out of one end. The **headset jack** is on the opposite end, in line with the plug. The **MIC jack** is on the side: the recording cable goes there. Plugging the headset into the MIC jack is an easy mistake: you'll barely hear the call and the caller won't hear you.
+>
+> ![RECAP S2 setup: phone plug into the phone adapter (D), headset into the end jack (A), recording cable from the side jack (C) to the computer's adapter (B)](../assets/images/product/recap-s2-setup.svg)
+>
+> **A** headset into the end jack · **B** recording adapter into your computer · **C** recording cable from the side (MIC) jack to B · **D** S2 into the phone adapter, then the phone **last**
+
 **Audio flow:**
 
 ```mermaid
